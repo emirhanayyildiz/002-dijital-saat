@@ -1,13 +1,18 @@
-# Dijital Saat
+# Python Digital Clock
 
-Saniye bazlı canlı güncellenen masaüstü saati.
+A small desktop clock with a live, second-by-second display, implemented with Python's standard Tkinter GUI library.
 
-## Kurulum ve Çalıştırma
-Bu proje Python'ın standart `tkinter` kütüphanesini kullanır, ek kurulum gerektirmez.
+## Requirements
+
+- Python 3
+- Tkinter
+
+## Run
 
 ```bash
 python 002_dijital_saat.py
 ```
 
-## Lisans
-Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
+## License
+
+MIT. See [LICENSE](LICENSE).
